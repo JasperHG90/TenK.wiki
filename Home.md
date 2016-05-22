@@ -12,7 +12,7 @@ A copy of [this documentation](https://github.com/JasperHG90/TenK/wiki) is avail
 
 - Package name: TenK
 - Version: 0.01
-- [Documentation](https://github.com/JasperHG90/TenK)
+- [Documentation](https://github.com/JasperHG90/TenK/wiki)
 - [Report an issue](https://github.com/JasperHG90/TenK/issues)
 
 ## 1.1 Known issues
