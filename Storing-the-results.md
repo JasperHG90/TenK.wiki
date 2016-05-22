@@ -1,5 +1,3 @@
-# 5 Storing the results
-
 There are several ways in which you can store the results of the `TenK_process` function. Here, I'll outline 4 ways to do this.
 
 ## 5.1 JavaScript Object Notation (JSON)
