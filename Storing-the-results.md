@@ -35,16 +35,6 @@ After installing postgresql, you can use the `RPostgreSQL` package to store and 
 
 The first step is to create a table with field names and data types. The example below does this for all metadata. In your own case, you may want to delete some of these fields if you don't require them.
 
-```{r, include=FALSE, results="hide"}
-library(RPostgreSQL)
-# Open connection
-db <- dbConnect(PostgreSQL(), user = "Jasper", host = "127.0.0.1")
-# Drop db
-dbSendQuery(db, "DROP TABLE IF EXISTS tenk_reports ;")
-# Disconnect
-dbDisconnect(db)
-```
-
 ```{r}
 # Install if you don't have this package
 library(RPostgreSQL)
@@ -195,13 +185,6 @@ res_mongo_list <- mongo.bson.to.list(res_mongo)
 res_mongo <- mongo.find.all(m, ns)
 # Disconnect
 mongo.destroy(m)
-```
-
-```{r, include=FALSE, results="hide"}
-# Drop mongo collection
-mongo <- mongo.create()
-mongo.drop.database(mongo, "tenk_reports")
-mongo.destroy(mongo)
 ```
 
 Note that, unlike with postgresql, the data does not automatically have the right data type. This is a drawback of schema-less databases like mongo. 
