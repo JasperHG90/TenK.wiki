@@ -6,6 +6,8 @@
 
 This document introduces basic usage of the `TenK` package. 
 
+A copy of this documentation is available via R in PDF format. To view it, execute `r vignette("TenK")` in your R console.
+
 # 1. Package information
 
 - Package name: TenK
