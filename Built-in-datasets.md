@@ -7,6 +7,4 @@ dim(filings10K2013)
 
 For more information about these data, execute `?filings10K2013` in the R console.
 
-The master.idx file for each year were converted to CSV using the following script:
-
-<script src="https://gist.github.com/JasperHG90/b7bd9bee3eed6ad7332f5cbce76a6b5f.js"></script>
+The script used to scrape the master.idx file for 10-K report urls can be found [here](https://gist.github.com/JasperHG90/b7bd9bee3eed6ad7332f5cbce76a6b5f)
